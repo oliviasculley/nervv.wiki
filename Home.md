@@ -8,4 +8,4 @@ Here you can find examples and documentation for creating and integrating NERVV 
 
 ## Supplementary Materials
 * [Sample Scenes](sample-scene)
-* [Contribution Guide](https://gitlab.com/csculley/nervv/blob/master/CONTRIBUTING.md)
+* [Contribution Guide](https://github.com/oliviasculley/nervv/blob/master/CONTRIBUTING.md)
