@@ -1,4 +1,3 @@
-## Interfaces
 This contains a list of all the core interfaces that NERVV requires for integration. You can choose to integrate these interfaces from the ground up, or use one of the [ready-made base classes](base-classes).
 
 * [IMachine](https://github.com/oliviasculley/nervv/blob/master/Assets/Scripts/Interfaces/IMachine.cs) - The core machine interface which contains all the necessary information fields such as name, manufacturer, model, etc. It also contains a List<Axis> which contains the current values for each of the machine's axes.
