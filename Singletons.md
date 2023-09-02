@@ -6,6 +6,6 @@ and ensuring that it returns true.
 * [InputManager](https://github.com/oliviasculley/nervv/blob/master/Assets/Scripts/InputManager.cs) - Keeps track of all the inputs in the scene. Any script implementing the [IInputSource](https://github.com/oliviasculley/nervv/blob/master/Assets/Scripts/Interfaces/IInputSource.cs) interface must attempt to add itself to the InputManager in Start() or later by utilizing
 `AddInput(this)`
 and ensuring that it returns true.
-* [OutputManager](https://github.com/oliviasculley/nervv/blob/master/Assets/Scripts/OutputManager.cs) - Keeps track of all the inputs in the scene. Any script implementing the [IOutputSource](https://github.com/oliviasculley/nervv/blob/master/Assets/Scripts/Interfaces/IOutputSource.cs) interface must attempt to add itself to the OutputManager in Start() or later by utilizing
+* [OutputManager](https://github.com/oliviasculley/nervv/blob/master/Assets/Scripts/OutputManager.cs) - Keeps track of all the outputs in the scene. Any script implementing the [IOutputSource](https://github.com/oliviasculley/nervv/blob/master/Assets/Scripts/Interfaces/IOutputSource.cs) interface must attempt to add itself to the OutputManager in Start() or later by utilizing
 `AddOutput(this)`
 and ensuring that it returns true.
